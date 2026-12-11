@@ -21,7 +21,7 @@
     "recharts": "^3.10.1",
     "server-only": "^0.0.1",
     "sonner": "^1.7.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.6",
