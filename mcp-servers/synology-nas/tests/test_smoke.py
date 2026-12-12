@@ -8,7 +8,6 @@ import yaml
 from permission_engine.config import load_config
 from permission_engine.enforcer import PermissionEnforcer
 
-
 MINIMAL_CONFIG = {
     "server": {
         "name": "synology-mcp",

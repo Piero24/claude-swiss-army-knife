@@ -13,7 +13,6 @@ from permission_engine.enforcer import (
 )
 from permission_engine.audit import read_audit_log
 
-
 CONFIG_YAML = """
 server:
   name: test-mcp
