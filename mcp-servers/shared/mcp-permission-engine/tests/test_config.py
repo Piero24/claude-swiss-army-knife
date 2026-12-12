@@ -10,7 +10,6 @@ from pydantic import ValidationError
 from permission_engine.config import ConfigLoader, _resolve_env_vars, load_config
 from permission_engine.models import AccessLevel, ServerConfig
 
-
 VALID_CONFIG_YAML = """
 server:
   name: test-mcp
@@ -134,14 +133,12 @@ class TestConfigLoader:
         with tempfile.NamedTemporaryFile(
             mode="w", suffix=".yaml", delete=False
         ) as f:
-            f.write(
-                """
+            f.write("""
 server:
   name: test
 permissions:
   default_access: invalid_value
-"""
-            )
+""")
             f.flush()
             path = f.name
 
